@@ -31,11 +31,11 @@ export default function Contact() {
           <p className="flex items-center space-x-3">
             <FaGithub className="text-blue-500 text-xl" />
             <a
-              href="https://github.com/"
+              href="https://github.com/Abhishekb23"
               target="_blank"
               rel="noopener noreferrer"
               className="text-blue-500 hover:underline"
-            >
+            > 
               github.com
             </a>
           </p>
